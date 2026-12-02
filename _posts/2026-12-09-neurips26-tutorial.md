@@ -14,9 +14,9 @@ tags:
 
 <sup>1,3</sup>Virginia Tech, <sup>2</sup>Texas A&M
 
-Time: **December 9, 2026, Time TBD**
+Time: **December 9, 2026, 11 am - 2 pm EST**
 
-Location: **Atlanta, GA @ Georgia World Congress Center, Room TBD**
+Location: **Atlanta, GA @ Georgia World Congress Center, C111-112**
 
 
 ## Abstract:
