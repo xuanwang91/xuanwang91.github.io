@@ -28,10 +28,10 @@ A recording of our tutorial will be released after the conference.
 
 
 ## Slides:
-- Introduction \[[Slides]()]
-- Part I: Unified Theory of Multi-Agent Communication \[[Slides]()]
-- Part II: LLM-Based Multi-Agent Communication \[[Slides]()]
-- Summary: Evaluation and Reliability \[[Slides]()]
+- Introduction \[[Slides](https://drive.google.com/file/d/1Scd1dyqu9W5GN54QQWKbQKpGdG319te2/view?usp=sharing)]
+- Part I: Unified Theory of Multi-Agent Communication \[[Slides](https://drive.google.com/file/d/15rPrwr0INyvjT2_FyyF4PHEMuF7sl5qa/view?usp=sharing)]
+- Part II: LLM-Based Multi-Agent Communication \[[Slides](https://drive.google.com/file/d/1rcw8jFUIaOKcPWW3lyWuDMXcc_okPjTK/view?usp=sharing)]
+- Summary: Evaluation and Reliability \[[Slides](https://drive.google.com/file/d/1y-KkBViQy0v4zzi-3-toD_D-N7n_Vkcw/view?usp=sharing)]
 
 
 ## Presenters: 
