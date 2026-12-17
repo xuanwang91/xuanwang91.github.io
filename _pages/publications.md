@@ -20,6 +20,7 @@ I develop **scalable and reliable learning systems**, focusing on foundation mod
 - [**EMNLP 2025**] [BTW: A Non-Parametric Variance Stabilization Framework for Multimodal Model Integration](https://aclanthology.org/2025.findings-emnlp.815.pdf). Jun Hou, Le Wang, and **Xuan Wang**.
 
 ## Agentic and Multi-Agent Systems
+- [**ICLR 2027**] [Code2Evidence: Explicit Knowledge Organization for Multi-Agent Search and Reasoning](https://openreview.net/pdf?id=3Loaz94xKS). Zhenyu Bi, Olivia Xiao, Yuchen Zhuang, Yang Li, Meng Lu, Haipeng Chen, Wenqi Shi, and **Xuan Wang**.
 - [**ICML 2026**] [A Diagnostic Study of Multi-Agent LLMs for Real-World Debates](https://icml.cc/virtual/2026/poster/66089). Priya Pitre, Gaurav Srivastava, Lu Zhang, Le Wang, Naren Ramakrishnan, and **Xuan Wang**.
 - [**ACL 2025**] [ConsensAgent: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation](https://aclanthology.org/2025.findings-acl.1141.pdf). Priya Pitre, Naren Ramakrishnan, and **Xuan Wang**.
 - [**ACL 2025**] [CrossAgentIE: Cross-Type and Cross-Task Multi-Agent LLM Collaboration for Zero-Shot Information Extraction](https://aclanthology.org/2025.findings-acl.718.pdf). Meng Lu, Yuzhang Xie, Zhenyu Bi, Shuxiang Cao, and **Xuan Wang**.
