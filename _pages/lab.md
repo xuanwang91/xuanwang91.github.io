@@ -8,6 +8,7 @@ permalink: /lab/
 
 ## PhD Students
 
+- [Pingxuan Huang](https://www.linkedin.com/in/pingxuan-huang-192532105/) (2027 Spring)
 - [Yi Fang](https://www.linkedin.com/in/yi-fang-70519124a/) (2025 Fall)
 - [Priya Pitre](https://priyapitre.github.io/) (2024 Fall)
 - [Jun Hou](https://junehou.github.io/) (2024 Fall)
